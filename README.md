@@ -142,7 +142,7 @@ Most of the data could be bought e.g. [dbd](https://medium.com/incubate-co-th/%E
   Data Channel for Government Officials.
 
 * **[Twitter (X) Trends in Thailand](https://twtdata.com/twitter-trends/thailand/)**
-  Trending topics on X in Thailand and Bangkok, with a dated daily archive.
+  Trending topics on X in Thailand and Bangkok, with dated daily pages: the past week free, older days with a subscription.
 
 ## Metropolis
 
